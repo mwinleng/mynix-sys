@@ -160,10 +160,10 @@
      ghostty
      zsh
      rofi
-     libsForQt5.qt5.qtsvg
-     libsForQt5.qt5.qtimageformats
-     libsForQt5.qt5.qtmultimedia
-     libsForQt5.qt5.qtdeclarative
+     qt5.qtsvg
+     qt5.qtimageformats
+     qt5.qtmultimedia
+     qt5.qtdeclarative
      qt6.qt5compat
      flatpak
      vimPlugins.nvim-lspconfig
