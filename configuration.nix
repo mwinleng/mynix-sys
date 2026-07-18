@@ -128,7 +128,7 @@
       };
     };
   })
-     nm-applet
+     networkmanager_dmenu
      nodejs
      sqls
      discord
