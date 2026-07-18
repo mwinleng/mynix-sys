@@ -128,6 +128,7 @@
       };
     };
   })
+     nm-applet
      nodejs
      sqls
      discord
