@@ -131,6 +131,7 @@
       };
     };
   })
+     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      networkmanager_dmenu
      nodejs
      sqls
