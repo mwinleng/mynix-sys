@@ -64,6 +64,8 @@
      portalPackage = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;
    };
    programs.niri.enable = true;
+   services.upower.enable = true;
+   hardware.bluetooth.enable = true;
 
    # services.displayManager.sddm = {
    #   enable = true;
@@ -74,12 +76,12 @@
    # };
 
     services.dbus.enable = true;
-    services.tlp = {
-     enable = true;
-     pd.enable = true;
-    };
+#    services.tlp = {
+ #    enable = true;
+  #   pd.enable = true;
+   # };
     
-    services.power-profiles-daemon.enable = false;
+    services.power-profiles-daemon.enable = true;
   
   # Configure keymap in X11
    services.xserver.xkb.layout = "us";
