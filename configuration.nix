@@ -27,7 +27,8 @@
    device = "nodev";
    configurationLimit = 6;
    useOSProber = true;
-   enableCryptodisk = true; 
+   enableCryptodisk = true;
+   theme = "${pkgs.kdePackages.breeze-grub}/grub/themes/breeze";
    };
    
   boot.loader.efi = {
@@ -132,6 +133,7 @@
       };
     };
   })
+     kdePackages.breeze-grub
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      networkmanager_dmenu
      nodejs
