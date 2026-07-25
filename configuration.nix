@@ -146,7 +146,7 @@
     };
   })
      mangohud
-     protonup
+     protonup-ng
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
