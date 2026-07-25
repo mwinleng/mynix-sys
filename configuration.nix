@@ -57,7 +57,11 @@
   #   keyMap = "us";
      useXkbConfig = true; # use xkb.options in tty.
    };
-  programs.steam.enable = true;
+  programs.steam.enable = {
+    enable = true;
+    remotePlay.openFirewall = true;
+    dedicatedServer.openFirewall = true;
+  };
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
    programs.hyprland = {
