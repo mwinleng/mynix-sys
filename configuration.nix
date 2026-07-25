@@ -10,10 +10,6 @@
       ./hardware-configuration.nix
     ];
 
-  hardware.opengl = {
-    enable = true;
-  };
-
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
   nix.settings.experimental-features = "nix-command flakes";
   nixpkgs.config.allowUnfree = true;
