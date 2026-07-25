@@ -12,8 +12,6 @@
 
   hardware.opengl = {
     enable = true;
-    driSupport = true;
-    driSupport32Bit = true;
   };
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
