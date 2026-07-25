@@ -61,6 +61,7 @@
     enable = true;
     dedicatedServer.openFirewall = true;
     remotePlay.openFirewall = true;
+    extraArgs = "-cef-disable-gpu";
   };
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
