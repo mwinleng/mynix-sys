@@ -10,7 +10,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, nixos-hardware }@inputs: 
+  outputs = { hyprland, self, nixpkgs, nixos-hardware }@inputs: 
   {
   nixosConfigurations.tuxburd = nixpkgs.lib.nixosSystem {
    specialArgs = { inherit inputs; };
