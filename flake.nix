@@ -4,18 +4,19 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
     hyprland.url = "github:hyprwm/Hyprland";
-    noctalia = {
-      url = "github:noctalia-dev/noctalia";
+    nixos-hardware = {
+      url = "github:Nixos/nixos-hardware"
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs = { nixpkgs, ... }@inputs: 
+  outputs = { nixpkgs, nixos-hardware }@inputs: 
   {
   nixosConfigurations.tuxburd = nixpkgs.lib.nixosSystem {
    specialArgs = { inherit inputs; };
    modules = [
-     ./configuration.nix 
+     ./configuration.nix
+     nixos-hardware.nixosModules.lenovo-thinkpad-t480
     ]; 
    };
   };
