@@ -65,7 +65,11 @@
     enable = true;
     dedicatedServer.openFirewall = true;
     remotePlay.openFirewall = true;
+    gamescopeSession.enable = true;
   };
+
+  programs.gamemode.enable = true;
+  
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
    programs.hyprland = {
@@ -141,6 +145,8 @@
       };
     };
   })
+     mangohud
+     protonup
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
