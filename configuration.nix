@@ -80,6 +80,27 @@
    #   };
    # };
 
+   programs.zsh = {
+     enable = true;
+     autosuggestions = {
+       async = true;
+       enable = true;
+       strategy = [
+         "history"
+       ];
+       enableCompletion = true;
+       enableLsColors = true;
+       histSize = 500;
+       ohMyZsh = {
+         enable = true;
+         theme = "ys";
+         
+       };
+       shellAliases = {
+         ./.zshrc
+       };
+     };
+   };
     services.dbus.enable = true;
 #    services.tlp = {
  #    enable = true;
