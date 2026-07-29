@@ -41,8 +41,7 @@
 
   services.flatpak.enable = true; 
 
-   environment.variables.EDITOR = pkgs.lib.mkOverride 0 "neovim";
-   programs.zsh.enableCompletion = true;
+   environment.variables.EDITOR = pkgs.lib.mkOverride 0 "helix";
    networking.hostName = "tuxburd"; # Define your hostname.
 
   # Configure network connections interactively with nmcli or nmtui.
@@ -73,7 +72,28 @@
    services.upower.enable = true;
    hardware.bluetooth.enable = true;
    programs.xwayland.enable = true;
-
+  # programs.zsh = {
+  #   enable = true;
+  #   autosuggestions = {
+  #     enable = true;
+  #     async = true;
+  #     highlightStyle = "fg=8";
+  #     strategy = [
+  #       "history"
+  #     ];
+  #   };
+  #   enableCompletion = true;
+  #   enableLsColors = true;
+  #   histSize = 500;
+  #   ohMyZsh = {
+  #     enable= true;
+  #     theme = "ys";
+  #   };
+  #   setOptions = [
+  #     "HIST_IGNORE_DUPS"
+  #     "SHARE_HISTORY"
+  #   ];
+  # };
    # services.displayManager.sddm = {
    #   enable = true;
    #   theme = "catppucin-mocha-mauve";
@@ -105,8 +125,6 @@
      pulse.enable = true;
    };
 
-   programs.zsh.enable = true;
-   users.defaultUserShell = pkgs.zsh;
   # Enable touchpad support (enabled default in most desktopManager).
    services.libinput.enable = true;
 
@@ -172,7 +190,6 @@
      quickshell
      zellij
      ghostty
-     zsh
      rofi
      qt5.qtsvg
      qt5.qtimageformats
