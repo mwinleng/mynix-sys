@@ -72,28 +72,6 @@
    services.upower.enable = true;
    hardware.bluetooth.enable = true;
    programs.xwayland.enable = true;
-  # programs.zsh = {
-  #   enable = true;
-  #   autosuggestions = {
-  #     enable = true;
-  #     async = true;
-  #     highlightStyle = "fg=8";
-  #     strategy = [
-  #       "history"
-  #     ];
-  #   };
-  #   enableCompletion = true;
-  #   enableLsColors = true;
-  #   histSize = 500;
-  #   ohMyZsh = {
-  #     enable= true;
-  #     theme = "ys";
-  #   };
-  #   setOptions = [
-  #     "HIST_IGNORE_DUPS"
-  #     "SHARE_HISTORY"
-  #   ];
-  # };
    # services.displayManager.sddm = {
    #   enable = true;
    #   theme = "catppucin-mocha-mauve";
