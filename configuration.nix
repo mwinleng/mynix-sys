@@ -151,6 +151,7 @@
       };
     };
   })
+     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      mangohud
      protonup-ng
      kdePackages.breeze-grub
