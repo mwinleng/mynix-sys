@@ -139,7 +139,8 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
-     telegram-desktop
+     nil
+     nixd
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      mangohud
      protonup-ng
