@@ -138,7 +138,6 @@
      nixd
      nixfmt
      bash-language-server
-     bashls
      lua-language-server
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      mangohud
