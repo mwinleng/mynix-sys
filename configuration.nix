@@ -13,7 +13,11 @@
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
   nix.settings.experimental-features = "nix-command flakes";
   nixpkgs.config.allowUnfree = true;
-  
+  services.emacs = {
+    package = pkgs.emacs;
+    install = true;
+    enable = true;
+  };
   #Luks encryption
    boot.initrd.luks.devices."cryptroot" = {
    device = "/dev/disk/by-uuid/8b642762-d825-43db-8380-414c9391abba";
@@ -135,22 +139,7 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
-     (catppuccin-sddm.override {
-       flavor = "mocha";
-       accent = "mauve";
-     })
-     (neovim.override {
-    configure = {
-       customRC = "luafile /home/tuxi/.config/nvim/init.lua"; 
-
-      packages.myPlugins = with pkgs.vimPlugins; {
-        start = [ 
-          nvim-lspconfig 
-           nvim-treesitter # Uncomment this if you want treesitter via Nix too
-        ];
-      };
-    };
-  })
+     telegram-desktop
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      mangohud
      protonup-ng
