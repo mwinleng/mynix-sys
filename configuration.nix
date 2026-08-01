@@ -29,6 +29,7 @@
    useOSProber = true;
    enableCryptodisk = true;
    theme = "${pkgs.kdePackages.breeze-grub}/grub/themes/breeze";
+   extraEntries = "\nmenuentry \"Uefi Firmware Settings\" {\n fwsetup \n}\n";
    };
    
   boot.loader.efi = {
