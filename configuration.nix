@@ -135,8 +135,11 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
-     nil
      nixd
+     nixfmt
+     bash-language-server
+     bashls
+     lua-language-server
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      mangohud
      protonup-ng
