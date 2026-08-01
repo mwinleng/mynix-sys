@@ -228,6 +228,10 @@ services.keyd = {
           # Home and End (Mapped to i and a)
           i = "home";
           a = "end";
+            
+          #delete and backspace
+          p = "backspace";
+          o = "delete";
           
           # Page Up and Page Down (Mapped to u and d)
           u = "pageup";
