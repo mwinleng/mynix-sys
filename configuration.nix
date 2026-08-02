@@ -78,7 +78,6 @@
      theme = "catppucin-mocha-mauve";
      wayland = {
        enable = true;
-       compositor = "hyprland";
      };
    };
 
