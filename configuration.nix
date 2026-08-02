@@ -81,7 +81,7 @@
      };
    };
 
-   services.udisks2 = enable;
+   services.udisks2.enable = true; 
 
    programs.zsh = {
      enable = true;
