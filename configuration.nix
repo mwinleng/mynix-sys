@@ -73,13 +73,14 @@
    services.upower.enable = true;
    hardware.bluetooth.enable = true;
    programs.xwayland.enable = true;
-   # services.displayManager.sddm = {
-   #   enable = true;
-   #   theme = "catppucin-mocha-mauve";
-   #   wayland = {
-   #     enable = true;
-   #   };
-   # };
+   services.displayManager.sddm = {
+     enable = true;
+     theme = "catppucin-mocha-mauve";
+     wayland = {
+       enable = true;
+       compositor = "hyprland";
+     };
+   };
 
    programs.zsh = {
      enable = true;
