@@ -147,6 +147,7 @@
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     kdePackages.kdeconnect-kde
      sqls
      discord
      sqlfluff
