@@ -81,6 +81,8 @@
      };
    };
 
+   services.udisks2 = enable;
+
    programs.zsh = {
      enable = true;
      autosuggestions = {
@@ -120,7 +122,11 @@
      enable = true;
      pulse.enable = true;
    };
-
+   programs.localsend = {
+     package = pkgs.localsend;
+     enable = true;
+     openFirewall = true;
+   };
   # Enable touchpad support (enabled default in most desktopManager).
    services.libinput.enable = true;
 
@@ -156,7 +162,6 @@
      discord
      sqlfluff
      fd
-     localsend
      ripgrep
      fzf
      gnumake
