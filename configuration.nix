@@ -169,6 +169,7 @@
      unzip
      pyright
      qemu
+     fetch
      black
      clang-tools
      vscode-langservers-extracted
