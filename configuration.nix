@@ -83,23 +83,23 @@
 
    services.udisks2.enable = true; 
 
-   programs.zsh = {
-     enable = true;
-     autosuggestions = {
-       async = true;
-       enable = true;
-       strategy = [
-         "history"
-       ];
-     };
-     enableCompletion = true;
-     enableLsColors = true;
-     histSize = 500;
-     ohMyZsh = {
-       enable = true;
-       theme = "ys";
-     };
-   };
+ #  programs.zsh = {
+ #    enable = true;
+ #    autosuggestions = {
+ #      async = true;
+ #      enable = true;
+ #      strategy = [
+ #        "history"
+ #      ];
+ #    };
+ #    enableCompletion = true;
+ #    enableLsColors = true;
+ #    histSize = 500;
+ #    ohMyZsh = {
+ #      enable = true;
+ #      theme = "ys";
+ #    };
+ #  };
     services.dbus.enable = true;
 #    services.tlp = {
  #    enable = true;
@@ -138,7 +138,8 @@
        tree
      ];
    };
-  users.defaultUserShell = pkgs.zsh;
+  users.defaultUserShell = pkgs.bash;
+  programs.bash.enable = true;
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
@@ -149,7 +150,6 @@
      })
      nixfmt
      bash-language-server
-     foot
      lua-language-server
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      mangohud
@@ -157,6 +157,7 @@
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     kitty
      pass
      sqls
      discord
@@ -185,8 +186,8 @@
      dbus
      hyprland 
      quickshell
+     wezterm
      zellij
-     ghostty
      rofi
      qt5.qtsvg
      qt5.qtimageformats
