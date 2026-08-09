@@ -140,6 +140,7 @@
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     fish
      kitty
      pass
      sqls
