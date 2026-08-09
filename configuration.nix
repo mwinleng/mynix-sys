@@ -43,7 +43,7 @@
   services.flatpak.enable = true; 
 
    environment.variables.EDITOR = pkgs.lib.mkOverride 0 "helix";
-   networking.hostName = "tuxburd"; # Define your hostname.
+   networking.hostName = "THINKCHAD"; # Define your hostname.
 
   # Configure network connections interactively with nmcli or nmtui.
   networking.networkmanager.enable = true;
