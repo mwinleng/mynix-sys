@@ -11,7 +11,7 @@
 
   outputs = { hyprland, self, nixpkgs, ... }@inputs: 
   {
-  nixosConfigurations.tuxburd = nixpkgs.lib.nixosSystem {
+  nixosConfigurations.THINKCHAD= nixpkgs.lib.nixosSystem {
    specialArgs = { inherit inputs; };
    modules = [
      ./configuration.nix
