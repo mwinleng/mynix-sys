@@ -3,7 +3,14 @@
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
 { config, lib, pkgs, inputs, ... }:
-
+let
+  bsolTheme = pkgs.fetchFromGitHub {
+    owner = "harishnkr";
+    repo = "bsol";
+    rev = "master";
+    sha256 = "1nhazccsp71lxjyw15lns2gpch182j66d54qw8spzlniv5yk4gvj";
+  };
+in
 {
   imports =
     [ # Include the results of the hardware scan.
@@ -28,8 +35,9 @@
    configurationLimit = 6;
    useOSProber = true;
    enableCryptodisk = true;
-   theme = "${pkgs.kdePackages.breeze-grub}/grub/themes/breeze";
+   theme = "${bsolTheme}/bsol";
    extraEntries = "\nmenuentry \"Uefi Firmware Settings\" {\n fwsetup \n}\n";
+   gfxmodeEfi = "1920x1080,auto";
    };
    
   boot.loader.efi = {
@@ -73,14 +81,23 @@
    services.upower.enable = true;
    hardware.bluetooth.enable = true;
    programs.xwayland.enable = true;
+
+   #theming
    services.displayManager.sddm = {
      enable = true;
      wayland = {
        enable = true;
      };
      package = pkgs.kdePackages.sddm;
+     settings = {
+       Theme = {
+         CursorTheme = "Bibata-Modern-Ice";
+         CursorSize = 24;
+       };
+     };
    };
 
+   #services
    services.udisks2.enable = true; 
 
     services.dbus.enable = true;
@@ -127,6 +144,7 @@
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      nixd
+     bibata-cursors
      nixfmt
      bash-language-server
      lua-language-server
@@ -164,7 +182,8 @@
      tlp-pd
      qt6.qtdeclarative
      dbus
-     hyprland 
+     hyprland
+     hyprcursor
      quickshell
      wezterm
      zellij
