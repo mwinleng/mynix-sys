@@ -48,7 +48,11 @@ in
   virtualisation.libvirtd.enable = true;
   programs.virt-manager.enable = true;
 
-  services.flatpak.enable = true; 
+  services.flatpak.enable = true;
+  services.displayManager.environment = {
+    XCURSOR_THEME = "Bibata-Modern-Ice";
+    XCURSOR_SIZE = "24";
+  };
 
    environment.variables.EDITOR = pkgs.lib.mkOverride 0 "helix";
    networking.hostName = "THINKCHAD"; # Define your hostname.
@@ -93,6 +97,9 @@ in
        Theme = {
          CursorTheme = "Bibata-Modern-Ice";
          CursorSize = 24;
+       };
+       General = {
+         GreeterEnvironment = "XCURSOR_THEME=Bibata-Modern-Ice,XCURSOR_SIZE=24";
        };
      };
    };
@@ -154,6 +161,8 @@ in
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     librewolf
+     noto-fonts-color-emoji
      fish
      kitty
      pass
