@@ -66,7 +66,6 @@ in
    i18n.defaultLocale = "en_US.UTF-8";
    console = {
      font = "Lat2-Terminus16";
-     keyMap = "us";
      useXkbConfig = true; # use xkb.options in tty.
    };
   programs.steam = {
@@ -76,7 +75,7 @@ in
   };
 
   # Enable the X11 windowing system.
-  # services.xserver.enable = true;
+   services.xserver.enable = true;
    programs.hyprland = {
      enable =  true;
      package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
@@ -90,7 +89,7 @@ in
    services.displayManager.sddm = {
      enable = true;
      wayland = {
-       enable = true;
+       enable = false;
        compositor = "kwin";
      };
      package = pkgs.kdePackages.sddm;
@@ -100,7 +99,7 @@ in
          CursorSize = 24;
        };
        General = {
-         GreeterEnvironment = "XCURSOR_THEME=Bibata-Modern-Ice,XCURSOR_SIZE=24";
+         GreeterEnvironment = "XCURSOR_THEME=Bibata-Modern-Ice,XCURSOR_SIZE=24,XKB_DEFAULT_LAYOUT=us";
        };
      };
    };
