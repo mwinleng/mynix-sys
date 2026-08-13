@@ -75,10 +75,10 @@
    programs.xwayland.enable = true;
    services.displayManager.sddm = {
      enable = true;
-     theme = "catppucin-mocha-mauve";
      wayland = {
        enable = true;
      };
+     package = pkgs.kdePackages.sddm;
    };
 
    services.udisks2.enable = true; 
