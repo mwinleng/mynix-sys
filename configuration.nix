@@ -127,10 +127,6 @@
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      nixd
-     (pkgs.catppuccin-sddm.override {
-      flavor = "mocha";
-      accent = "mauve";
-     })
      nixfmt
      bash-language-server
      lua-language-server
