@@ -49,7 +49,7 @@ in
   programs.virt-manager.enable = true;
 
   services.flatpak.enable = true;
-  services.displayManager.environment = {
+  services.displayManager.generic.environment = {
     XCURSOR_THEME = "Bibata-Modern-Ice";
     XCURSOR_SIZE = "24";
   };
@@ -66,7 +66,7 @@ in
    i18n.defaultLocale = "en_US.UTF-8";
    console = {
      font = "Lat2-Terminus16";
-  #   keyMap = "us";
+     keyMap = "us";
      useXkbConfig = true; # use xkb.options in tty.
    };
   programs.steam = {
@@ -91,6 +91,7 @@ in
      enable = true;
      wayland = {
        enable = true;
+       compositor = "kwin";
      };
      package = pkgs.kdePackages.sddm;
      settings = {
@@ -161,6 +162,8 @@ in
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+     adwaita-icon-theme
      librewolf
      noto-fonts-color-emoji
      fish
