@@ -167,7 +167,6 @@ in
      cmatrix
      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
      adwaita-icon-theme
-     librewolf
      noto-fonts-color-emoji
      fish
      kitty
