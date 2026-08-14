@@ -164,6 +164,7 @@ in
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     cmatrix
      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
      adwaita-icon-theme
      librewolf
