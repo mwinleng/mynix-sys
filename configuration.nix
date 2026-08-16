@@ -58,7 +58,10 @@ in
    networking.hostName = "THINKCHAD"; # Define your hostname.
 
   # Configure network connections interactively with nmcli or nmtui.
-  networking.networkmanager.enable = true;
+  networking.networkmanager = {
+    enable = true;
+    insertNameservers = ["1.1.1.1""1.0.0.1"];
+  };
 
   # Set your time zone.
    time.timeZone = "Africa/Lusaka";
