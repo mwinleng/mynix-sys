@@ -89,6 +89,11 @@ in
      enable = true;
      ignoreLid = false;
    };
+
+   services.thermald = {
+     enable = true;
+   };
+   
    hardware.bluetooth.enable = true;
    programs.xwayland.enable = true;
 
