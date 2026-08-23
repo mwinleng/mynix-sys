@@ -96,6 +96,7 @@ in
    
    hardware.bluetooth.enable = true;
    programs.xwayland.enable = true;
+   programs.nix-ld.enable = true;
 
    #theming
    services.displayManager.sddm = {
@@ -166,6 +167,10 @@ in
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      nixd
+     tree-sitter
+     screen
+     jetbrains-mono
+     neovim
      bibata-cursors
      nixfmt
      bash-language-server
@@ -204,7 +209,6 @@ in
      git 
      fastfetch
      tlp
-     vimPlugins.nvim-lspconfig
      tlp-pd
      qt6.qtdeclarative
      dbus
@@ -220,7 +224,6 @@ in
      qt5.qtdeclarative
      qt6.qt5compat
      flatpak
-     vimPlugins.nvim-lspconfig
      curl
      btop
      cava
