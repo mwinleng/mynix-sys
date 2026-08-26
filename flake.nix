@@ -26,7 +26,7 @@
 
        programs.qylock = {
          enable = true;
-         theme = "pixel-coffee";
+         theme = "forest";
          sddm.enable = true;
          quickshell.enable = true;
        };
