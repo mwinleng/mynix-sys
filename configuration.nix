@@ -195,7 +195,6 @@ in
      ripgrep
      fzf
      gnumake
-     xdg-xdg-desktop-portal-gnome
      gcc
      unzip
      pyright
@@ -242,12 +241,15 @@ in
      swayidle
      keyd
      dnsmasq
+     gnome-keyring
+     plasma-polkit-agent
   ];
 
 xdg.portal = {
   enable = true;
   extraPortals = with pkgs; [
     xdg-desktop-portal-gtk
+    xdg-desktop-portal-gnome
   ];
 };
 
