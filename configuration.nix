@@ -195,6 +195,7 @@ in
      ripgrep
      fzf
      gnumake
+     xdg-xdg-desktop-portal-gnome
      gcc
      unzip
      pyright
