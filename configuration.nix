@@ -209,6 +209,7 @@ in
      git 
      fastfetch
      tlp
+     niri
      tlp-pd
      qt6.qtdeclarative
      dbus
