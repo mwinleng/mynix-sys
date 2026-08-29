@@ -242,7 +242,7 @@ in
      keyd
      dnsmasq
      gnome-keyring
-     plasma-polkit-agent
+     polkit_gnome
   ];
 
 xdg.portal = {
