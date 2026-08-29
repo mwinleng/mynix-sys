@@ -116,7 +116,7 @@ in
        };
      };
    };
-
+   programs.niri.enable = true;
    #services
    services.udisks2.enable = true; 
 
