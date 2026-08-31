@@ -163,6 +163,10 @@ in
     enable = true;
 
   };
+  programs.neovim = {
+    enable = true;
+    viAlias = true;
+  };
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
@@ -170,7 +174,6 @@ in
      tree-sitter
      screen
      jetbrains-mono
-     neovim
      bibata-cursors
      nixfmt
      bash-language-server
