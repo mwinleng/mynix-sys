@@ -198,6 +198,7 @@ in
      gcc
      unzip
      pyright
+     python3
      qemu
      fetch
      black
