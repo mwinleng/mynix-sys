@@ -166,6 +166,13 @@ in
   programs.neovim = {
     enable = true;
     viAlias = true;
+    plugins = with pkgs.vimPlugins; [
+    (nvim-treesitter.withPlugins (p: [
+    p.lua
+    p.nix
+    p.python
+    ]))
+    ];
   };
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
