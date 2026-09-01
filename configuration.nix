@@ -246,6 +246,7 @@ in
      keyd
      dnsmasq
      gnome-keyring
+     bat
      polkit_gnome
   ];
 
