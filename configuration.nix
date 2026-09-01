@@ -78,6 +78,9 @@ in
     remotePlay.openFirewall = true;
   };
 
+  fonts.packages = with pkgs; [
+      nerd-fonts.jetbrains-mono
+    ]; 
   # Enable the X11 windowing system.
    services.xserver.enable = true;
    programs.hyprland = {
