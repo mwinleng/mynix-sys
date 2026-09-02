@@ -53,6 +53,42 @@ in
     XCURSOR_THEME = "Bibata-Modern-Ice";
     XCURSOR_SIZE = "24";
   };
+    # Note that the code from here to the next comment was written by claude
+    systemd.user.services.niri-env-import = {
+	description = "Import niri session environment into systemd/D-Bus";
+	script = ''
+	    ${pkgs.dbus}/bin/dbus-update-activation-environment --systemd \
+      WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP NIXOS_OZONE_WL
+	    ${pkgs.systemd}/bin/systemctl --user import-environment \
+      WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP
+	'';
+	wantedBy = [ "niri.service" ];
+	before = [ "quickshell.service" "mako.service" "swaybg.service" ];
+    };
+
+    systemd.user.services.mako = {
+	description = "Mako notification daemon";
+	after = [ "graphical-session.target" "niri-env-import.service" ];
+	partOf = [ "graphical-session.target" ];
+	wantedBy = [ "niri.service" ];
+	serviceConfig = {
+	    ExecStart = "${pkgs.mako}/bin/mako";
+	    Restart = "on-failure";
+	    RestartSec = 2;
+	};
+    };
+
+    systemd.user.services.swaybg = {
+	description = "Wallpaper (swaybg)";
+	after = [ "graphical-session.target" "niri-env-import.service" ];
+	partOf = [ "graphical-session.target" ];
+	wantedBy = [ "niri.service" ];
+	serviceConfig = {
+	    ExecStart = "${pkgs.swaybg}/bin/swaybg -i /home/tuxi/Downloads/943275.jpg -m fill";
+	    Restart = "no";
+	};
+    };
+    ##################End
 
    environment.variables.EDITOR = pkgs.lib.mkOverride 0 "helix";
    networking.hostName = "THINKCHAD"; # Define your hostname.
@@ -183,11 +219,13 @@ in
      bash-language-server
      lua-language-server
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+     swaybg
      mangohud
      protonup-ng
      kdePackages.breeze-grub
      networkmanager_dmenu
      nodejs
+     dbus
      cmatrix
      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
      adwaita-icon-theme
