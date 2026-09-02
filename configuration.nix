@@ -80,6 +80,7 @@ in
 
   fonts.packages = with pkgs; [
       nerd-fonts.jetbrains-mono
+      nerd-fonts.fira-code
     ]; 
   # Enable the X11 windowing system.
    services.xserver.enable = true;
