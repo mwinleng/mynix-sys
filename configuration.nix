@@ -7,6 +7,7 @@ let
     sha256 = "1nhazccsp71lxjyw15lns2gpch182j66d54qw8spzlniv5yk4gvj";
   };
 in
+
 {
   imports =
     [ # Include the results of the hardware scan.
@@ -203,6 +204,7 @@ in
 
    environment.systemPackages = with pkgs; [
      nixd
+     tmux
      tree-sitter
      screen
      jetbrains-mono
@@ -255,7 +257,6 @@ in
      hyprcursor
      quickshell
      wezterm
-     zellij
      rofi
      qt5.qtsvg
      qt5.qtimageformats
