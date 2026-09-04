@@ -231,6 +231,7 @@ in
      discord
      sqlfluff
      fd
+     cliphist
      ripgrep
      fzf
      gnumake
