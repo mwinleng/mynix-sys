@@ -206,7 +206,7 @@ in
      nixd
      tmux
      tree-sitter
-     screen
+     vim
      jetbrains-mono
      bibata-cursors
      nixfmt
