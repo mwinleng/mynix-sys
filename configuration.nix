@@ -207,6 +207,7 @@ in
      tmux
      tree-sitter
      vim
+     tealdeer
      jetbrains-mono
      bibata-cursors
      nixfmt
