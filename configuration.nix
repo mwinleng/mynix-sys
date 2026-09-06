@@ -230,6 +230,8 @@ in
      pass
      sqls
      discord
+     pwgen
+     john
      sqlfluff
      fd
      cliphist
