@@ -12,6 +12,7 @@ in
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      ./httpd.nix
     ];
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
