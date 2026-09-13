@@ -12,4 +12,5 @@
 	    };
 	};
     };
+ security.acme.acceptTerms = true;
 }
