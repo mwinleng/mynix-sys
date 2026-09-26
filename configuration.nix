@@ -262,7 +262,6 @@ in
      hyprcursor
      quickshell
      wezterm
-     rofi
      qt5.qtsvg
      qt5.qtimageformats
      qt5.qtmultimedia
