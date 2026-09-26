@@ -207,7 +207,7 @@ in
      nixd
      tmux
      tree-sitter
-     vim
+     vim-full
      tealdeer
      jetbrains-mono
      bibata-cursors
