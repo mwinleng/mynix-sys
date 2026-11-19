@@ -21,7 +21,6 @@ in
 
    boot.initrd.luks.devices."cryptroot" = {
    device = "/dev/disk/by-uuid/8b642762-d825-43db-8380-414c9391abba";
-   preLVM = true;
    };
 
    boot.loader.grub = {
