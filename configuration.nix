@@ -12,7 +12,8 @@ in
   imports =
     [ 
       ./hardware-configuration.nix
-      ./httpd.nix
+      ./services/
+      ./programs/
     ];
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
