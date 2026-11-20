@@ -40,12 +40,6 @@ in
   efiSysMountPoint = "/boot";
   };
 
-  virtualisation = {
-    libvirtd.enable = true;
-    docker.enable = true;
-    };
-  programs.virt-manager.enable = true;
-
   services.flatpak.enable = true;
   services.displayManager.generic.environment = {
     XCURSOR_THEME = "Bibata-Modern-Ice";
