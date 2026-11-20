@@ -84,7 +84,7 @@ in
     };
     ##################End
 
-   environment.variables.EDITOR = pkgs.lib.mkOverride 0 "neovim";
+   environment.variables.EDITOR = pkgs.lib.mkOverride 0 "nvim";
    networking.hostName = "THINKCHAD"; 
 
   networking.networkmanager = {
