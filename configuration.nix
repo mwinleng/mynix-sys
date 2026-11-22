@@ -214,6 +214,7 @@ in
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
      swaybg
      mangohud
+     go
      protonup-ng
      kdePackages.breeze-grub
      networkmanager_dmenu
