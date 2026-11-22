@@ -12,8 +12,8 @@ in
   imports =
     [ 
       ./hardware-configuration.nix
-      ./services
-      ./programs
+      ../services
+      ../programs
     ];
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
