@@ -202,6 +202,7 @@ in
 
    environment.systemPackages = with pkgs; [
      nixd
+     obsidian
      tmux
      tree-sitter
      vim-full
