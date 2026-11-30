@@ -7,10 +7,6 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia";
     };
-    zen-browser = {
-      url = "github:youwen5/zen-browser-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     qylock.url = "github:Darkkal44/qylock";
   };
 

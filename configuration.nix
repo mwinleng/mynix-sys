@@ -223,7 +223,6 @@ in
      nodejs
      dbus
      cmatrix
-     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
      adwaita-icon-theme
      noto-fonts-color-emoji
      fish
