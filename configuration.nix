@@ -246,6 +246,9 @@ in
      fetch
      black
      clang-tools
+     clang
+     pkg-config
+     cargo
      vscode-langservers-extracted
      kdePackages.qtdeclarative
      asm-lsp
