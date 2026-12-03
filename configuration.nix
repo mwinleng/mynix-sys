@@ -11,11 +11,13 @@ in
 {
   imports =
     [ 
+	inputs.pleamar-wm.nixosModules.default
       ./hardware-configuration.nix
       ./services
       ./programs
     ];
 
+  programs.pleamar-wm.enable = true;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
   nix.settings.experimental-features = [ "nix-command" "flakes" ]; 
   nixpkgs.config.allowUnfree = true;

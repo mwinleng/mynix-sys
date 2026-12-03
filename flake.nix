@@ -8,6 +8,7 @@
       url = "github:noctalia-dev/noctalia";
     };
     qylock.url = "github:Darkkal44/qylock";
+    pleamar-wm.url = "github:k4ditano/pleamar-wm";
   };
 
   outputs = { hyprland, self, nixpkgs, qylock, ... }@inputs: 
