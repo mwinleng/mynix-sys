@@ -399,6 +399,31 @@
         "type": "github"
       }
     },
+    "marea": {
+      "inputs": {
+        "nixpkgs": [
+          "pleamar-wm",
+          "nixpkgs"
+        ],
+        "pleamar": [
+          "pleamar-wm",
+          "pleamar"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791976862,
+        "narHash": "sha256-0Kw9crEPVwVuSBjOHLIEroX+QWdaAD8lSWF23ZjfyqI=",
+        "owner": "k4ditano",
+        "repo": "marea-plm",
+        "rev": "2b6a0649ec3a8d7d1122640c3f0d9b156bf56527",
+        "type": "github"
+      },
+      "original": {
+        "owner": "k4ditano",
+        "repo": "marea-plm",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1795234589,
@@ -446,6 +471,22 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1791260994,
+        "narHash": "sha256-Miqqk/ammqnTUxaoCyvtwoPeLbI1ksFyLxi/CazZpWY=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "151fa4e8ddfdd8dd25d945ad94ed54a13de9f6e4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1780243769,
         "narHash": "sha256-x5UQuRsH3MqI0U9afaXSNqzTPSeZlRLvFAav2Ux1pNw=",
         "owner": "NixOS",
@@ -478,6 +519,47 @@
         "type": "github"
       }
     },
+    "pleamar": {
+      "inputs": {
+        "nixpkgs": [
+          "pleamar-wm",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792825599,
+        "narHash": "sha256-bwuhNZnWCQ7uyFgMmrwfeMJWCYV0FFzVio3wM9YaZC4=",
+        "owner": "k4ditano",
+        "repo": "pleamar",
+        "rev": "f2689bb76906ba3e0b8f279fd196640a0cf9b600",
+        "type": "github"
+      },
+      "original": {
+        "owner": "k4ditano",
+        "repo": "pleamar",
+        "type": "github"
+      }
+    },
+    "pleamar-wm": {
+      "inputs": {
+        "marea": "marea",
+        "nixpkgs": "nixpkgs_4",
+        "pleamar": "pleamar"
+      },
+      "locked": {
+        "lastModified": 1796251802,
+        "narHash": "sha256-WO9c7Wms5nFwAD8LDfzZkAB9G/ilv6Pqt7ZjxmFvE+k=",
+        "owner": "k4ditano",
+        "repo": "pleamar-wm",
+        "rev": "949872c51234c6c9ff39b896c0b0d481bfe30d80",
+        "type": "github"
+      },
+      "original": {
+        "owner": "k4ditano",
+        "repo": "pleamar-wm",
+        "type": "github"
+      }
+    },
     "pre-commit-hooks": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -504,7 +586,7 @@
       "inputs": {
         "flake-compat": "flake-compat_2",
         "flake-utils": "flake-utils",
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_5"
       },
       "locked": {
         "lastModified": 1796077994,
@@ -525,6 +607,7 @@
         "hyprland": "hyprland",
         "nixpkgs": "nixpkgs_2",
         "noctalia": "noctalia",
+        "pleamar-wm": "pleamar-wm",
         "qylock": "qylock"
       }
     },
