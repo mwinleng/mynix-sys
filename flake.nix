@@ -8,7 +8,7 @@
       url = "github:noctalia-dev/noctalia";
     };
     qylock.url = "github:Darkkal44/qylock";
-    pleamar-wm.url = {
+    pleamar-wm = {
 	    url = "github:k4ditano/pleamar-wm";
 	    inputs.nixpkgs.follows = "nixpkgs";
 	};
