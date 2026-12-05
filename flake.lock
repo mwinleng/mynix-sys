@@ -159,11 +159,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1796395679,
-        "narHash": "sha256-LFnP7LaZpVlaRUZtf8wu3atLWNDMlQFyofjVPANIEQI=",
+        "lastModified": 1796417538,
+        "narHash": "sha256-YL8LZ5XmlcQRuaw4NlH6L5tKtBqumfw12qTyBjMJWaY=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "984b61c6ff97d8303544b9af42bdd148372b2dcd",
+        "rev": "a6a518a1a789a7e6fcc6fecaa76bb57420f7f329",
         "type": "github"
       },
       "original": {
@@ -411,11 +411,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1791976862,
-        "narHash": "sha256-0Kw9crEPVwVuSBjOHLIEroX+QWdaAD8lSWF23ZjfyqI=",
+        "lastModified": 1795333152,
+        "narHash": "sha256-Gpe1xlrz+PfdFBO+0CDQTxpKlKgLuvC9LwnOdQOxgPQ=",
         "owner": "k4ditano",
         "repo": "marea-plm",
-        "rev": "2b6a0649ec3a8d7d1122640c3f0d9b156bf56527",
+        "rev": "63f52a7ab50b079f7cb17499168e693d9866e3c5",
         "type": "github"
       },
       "original": {
@@ -533,11 +533,11 @@
         "pleamar": "pleamar"
       },
       "locked": {
-        "lastModified": 1796251802,
-        "narHash": "sha256-WO9c7Wms5nFwAD8LDfzZkAB9G/ilv6Pqt7ZjxmFvE+k=",
+        "lastModified": 1796452392,
+        "narHash": "sha256-Ujdwu6fTufgBTeZEE6NXgUSyxolL9NOI/jZDIOibJGA=",
         "owner": "k4ditano",
         "repo": "pleamar-wm",
-        "rev": "949872c51234c6c9ff39b896c0b0d481bfe30d80",
+        "rev": "74b4edfde2db4fe9de80409b1d9bc3c53f514053",
         "type": "github"
       },
       "original": {
