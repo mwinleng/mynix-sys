@@ -14,13 +14,12 @@
 	};
   };
 
-  outputs = { hyprland, self, nixpkgs, qylock,pleamar-wm, ... }@inputs: 
+  outputs = { hyprland, self, nixpkgs, qylock, ... }@inputs: 
   {
   nixosConfigurations.THINKCHAD = nixpkgs.lib.nixosSystem {
    system = "x86_64-linux";
    specialArgs = { inherit inputs; };
    modules = [
-     pleamar-wm.nixosModules.default
      ./configuration.nix
      qylock.nixosModules.default
      ({ pkgs, ... }: {

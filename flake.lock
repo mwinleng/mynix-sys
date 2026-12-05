@@ -471,22 +471,6 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1791260994,
-        "narHash": "sha256-Miqqk/ammqnTUxaoCyvtwoPeLbI1ksFyLxi/CazZpWY=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "151fa4e8ddfdd8dd25d945ad94ed54a13de9f6e4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_5": {
-      "locked": {
         "lastModified": 1780243769,
         "narHash": "sha256-x5UQuRsH3MqI0U9afaXSNqzTPSeZlRLvFAav2Ux1pNw=",
         "owner": "NixOS",
@@ -527,11 +511,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792825599,
-        "narHash": "sha256-bwuhNZnWCQ7uyFgMmrwfeMJWCYV0FFzVio3wM9YaZC4=",
+        "lastModified": 1796401698,
+        "narHash": "sha256-oKeDiPPZ/g0bOnCN2wvQaYf3AcSKabJCx/hppid1NUo=",
         "owner": "k4ditano",
         "repo": "pleamar",
-        "rev": "f2689bb76906ba3e0b8f279fd196640a0cf9b600",
+        "rev": "43c1d178bf02e62247b1170795d9abdcc89218ba",
         "type": "github"
       },
       "original": {
@@ -543,7 +527,9 @@
     "pleamar-wm": {
       "inputs": {
         "marea": "marea",
-        "nixpkgs": "nixpkgs_4",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
         "pleamar": "pleamar"
       },
       "locked": {
@@ -586,7 +572,7 @@
       "inputs": {
         "flake-compat": "flake-compat_2",
         "flake-utils": "flake-utils",
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1796301849,
