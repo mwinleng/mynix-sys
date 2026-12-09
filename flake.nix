@@ -4,6 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
     hyprland.url = "github:hyprwm/Hyprland";
+    llm-agents.url = "github:numtide/llm-agents.nix";
     noctalia = {
       url = "github:noctalia-dev/noctalia";
     };
