@@ -227,7 +227,6 @@ in
      adwaita-icon-theme
      noto-fonts-color-emoji
      fish
-     kitty
      pass
      sqls
      discord
@@ -262,7 +261,6 @@ in
      hyprland
      hyprcursor
      quickshell
-     wezterm
      qt5.qtsvg
      qt5.qtimageformats
      qt5.qtmultimedia
